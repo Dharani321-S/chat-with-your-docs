@@ -1,0 +1,17 @@
+About This Project
+
+This is a sample document you can upload to test the "Chat With Your Documents" app.
+
+What is RAG?
+Retrieval-Augmented Generation (RAG) is a technique that combines a retrieval system with a language model. Instead of relying only on what the model learned during training, RAG retrieves relevant passages from an external knowledge source at query time and feeds them to the model as context. This reduces hallucinations and lets the model answer questions about documents it has never seen before.
+
+Why chunking matters
+Documents are split into smaller chunks before being embedded and stored, because embedding models have limited input length, and smaller chunks lead to more precise retrieval. Overlapping chunks help preserve context that might otherwise be cut off at a chunk boundary.
+
+Why vector databases matter
+A vector database stores embeddings (numerical representations of text) and allows fast similarity search. When a user asks a question, the question is also embedded, and the database returns the chunks whose embeddings are most similar (closest in vector space) to the question's embedding.
+
+Try asking this app:
+- "What is RAG?"
+- "Why does chunking matter?"
+- "What does a vector database do?"
